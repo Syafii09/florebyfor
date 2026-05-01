@@ -1,0 +1,308 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-lato);
+  --font-serif: var(--font-playfair);
+  --font-accent: var(--font-cormorant);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* ─── FLORÈ Design Tokens ─── */
+:root {
+  --background: #F7F4EF;
+  --foreground: #2C2416;
+  --card: #FFFFFF;
+  --card-foreground: #2C2416;
+  --popover: #FFFFFF;
+  --popover-foreground: #2C2416;
+  --primary: #3D5A3E;
+  --primary-foreground: #F7F4EF;
+  --secondary: #EDE8DF;
+  --secondary-foreground: #2C2416;
+  --muted: #E8E0D5;
+  --muted-foreground: #A89880;
+  --accent: #8B6F47;
+  --accent-foreground: #F7F4EF;
+  --destructive: #C17B7B;
+  --border: #DDD5C8;
+  --input: #E8E0D5;
+  --ring: #3D5A3E;
+  --chart-1: #3D5A3E;
+  --chart-2: #8B6F47;
+  --chart-3: #C4A882;
+  --chart-4: #6B8F6C;
+  --chart-5: #C17B7B;
+  --sidebar: #F7F4EF;
+  --sidebar-foreground: #2C2416;
+  --sidebar-primary: #3D5A3E;
+  --sidebar-primary-foreground: #F7F4EF;
+  --sidebar-accent: #EDE8DF;
+  --sidebar-accent-foreground: #2C2416;
+  --sidebar-border: #DDD5C8;
+  --sidebar-ring: #3D5A3E;
+  --radius: 0.125rem;
+
+  /* FLORÈ extended palette */
+  --flore-bg-main: #F7F4EF;
+  --flore-bg-section: #EDE8DF;
+  --flore-bg-dark: #2C2416;
+  --flore-primary: #3D5A3E;
+  --flore-primary-light: #6B8F6C;
+  --flore-primary-soft: rgba(61, 90, 62, 0.1);
+  --flore-accent: #8B6F47;
+  --flore-accent-light: #C4A882;
+  --flore-accent-soft: rgba(139, 111, 71, 0.15);
+  --flore-muted: #E8E0D5;
+  --flore-text-primary: #2C2416;
+  --flore-text-secondary: #6B5E4E;
+  --flore-text-muted: #A89880;
+  --flore-text-on-dark: #F7F4EF;
+  --flore-border: #DDD5C8;
+  --flore-success: #4A7C59;
+  --flore-rose: #C17B7B;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  /* Custom scrollbar — earthy warm */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--flore-muted);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--flore-accent-light);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--flore-accent);
+  }
+
+  /* Text selection */
+  ::selection {
+    background: var(--flore-primary-soft);
+    color: var(--flore-primary);
+  }
+
+  /* Focus visible */
+  :focus-visible {
+    outline: 2px solid var(--flore-primary);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+/* ─── Typography helpers ─── */
+.font-playfair { font-family: var(--font-playfair), Georgia, serif; }
+.font-cormorant { font-family: var(--font-cormorant), Georgia, serif; }
+
+/* ─── Paper texture overlay ─── */
+.paper-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ─── Floating Petals Animation ─── */
+@keyframes petal-fall {
+  0% {
+    transform: translateY(-10vh) translateX(0) rotate(0deg) scale(0.8);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(110vh) translateX(60px) rotate(360deg) scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes petal-sway {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(30px); }
+}
+
+.petal {
+  position: absolute;
+  animation: petal-fall linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ─── Marquee animation ─── */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+/* ─── Pulse glow for WA button ─── */
+@keyframes wa-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+}
+
+.animate-wa-pulse {
+  animation: wa-pulse 2s ease-in-out infinite;
+}
+
+/* ─── Loading screen petal grow ─── */
+@keyframes petal-grow {
+  from { transform: scale(0) rotate(-45deg); opacity: 0; }
+  to { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.animate-petal-grow {
+  animation: petal-grow 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* ─── Image loading states — smooth fade-in as images load ─── */
+img {
+  transition: opacity 0.3s ease;
+}
+
+/* When Next.js Image is loading, it has opacity near 0 */
+[data-nimg="fill"].loading,
+[data-nimg="fill"].fill.loading,
+img[loading="lazy"][fetchpriority="low"],
+img[loading="lazy"]:not([src]) {
+  opacity: 0;
+}
+
+/* Smooth fade-in once image is loaded */
+img[src],
+[data-nimg="fill"][style*="background-image"],
+.img-loaded {
+  animation: img-fade-in 0.4s ease forwards;
+}
+
+@keyframes img-fade-in {
+  from { opacity: 0; transform: scale(1.02); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ─── Image warm sepia treatment ─── */
+.img-warm {
+  filter: sepia(8%) saturate(95%) brightness(1.02);
+}
+
+.img-warm-hover {
+  transition: filter 0.5s ease;
+}
+
+.img-warm-hover:hover {
+  filter: sepia(15%) saturate(100%) brightness(1.05);
+}
+
+/* ─── Botanical ornament SVG helpers ─── */
+.ornament-leaf {
+  opacity: 0.12;
+}
+
+/* ─── Divider ornament ─── */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.ornament-divider::before,
+.ornament-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--flore-border), transparent);
+}
+
+/* ─── Shadcn overrides for FLORÈ palette ─── */
+.dark {
+  --background: #1E1810;
+  --foreground: #F7F4EF;
+  --card: #2C2416;
+  --card-foreground: #F7F4EF;
+  --popover: #2C2416;
+  --popover-foreground: #F7F4EF;
+  --primary: #6B8F6C;
+  --primary-foreground: #F7F4EF;
+  --secondary: #3D3020;
+  --secondary-foreground: #F7F4EF;
+  --muted: #3D3020;
+  --muted-foreground: #C4A882;
+  --accent: #C4A882;
+  --accent-foreground: #2C2416;
+  --destructive: #C17B7B;
+  --border: rgba(255,255,255,0.08);
+  --input: rgba(255,255,255,0.1);
+  --ring: #6B8F6C;
+  --sidebar: #1E1810;
+  --sidebar-foreground: #F7F4EF;
+  --sidebar-primary: #6B8F6C;
+  --sidebar-primary-foreground: #F7F4EF;
+  --sidebar-accent: #2C2416;
+  --sidebar-accent-foreground: #F7F4EF;
+  --sidebar-border: rgba(255,255,255,0.08);
+  --sidebar-ring: #6B8F6C;
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <!-- Warm paper background -->
+  <rect width="192" height="192" rx="40" fill="#F7F4EF"/>
+  <!-- Flower petals -->
+  <ellipse cx="96" cy="68" rx="26" ry="44" fill="#3D5A3E" opacity="0.9" transform="rotate(0 96 96)"/>
+  <ellipse cx="96" cy="68" rx="26" ry="44" fill="#3D5A3E" opacity="0.85" transform="rotate(60 96 96)"/>
+  <ellipse cx="96" cy="68" rx="26" ry="44" fill="#3D5A3E" opacity="0.9" transform="rotate(120 96 96)"/>
+  <ellipse cx="96" cy="68" rx="26" ry="44" fill="#3D5A3E" opacity="0.85" transform="rotate(180 96 96)"/>
+  <ellipse cx="96" cy="68" rx="26" ry="44" fill="#3D5A3E" opacity="0.9" transform="rotate(240 96 96)"/>
+  <ellipse cx="96" cy="68" rx="26" ry="44" fill="#3D5A3E" opacity="0.85" transform="rotate(300 96 96)"/>
+  <!-- Center -->
+  <circle cx="96" cy="96" r="22" fill="#C4A882"/>
+  <circle cx="96" cy="96" r="16" fill="#8B6F47"/>
+  <circle cx="96" cy="96" r="8" fill="#F7F4EF"/>
+  <!-- Stem -->
+  <line x1="96" y1="118" x2="96" y2="175" stroke="#3D5A3E" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Leaf -->
+  <path d="M96 148 Q80 140 76 130 Q86 132 96 148Z" fill="#4A7C59" opacity="0.8"/>
+  <path d="M96 152 Q112 144 116 134 Q106 136 96 152Z" fill="#4A7C59" opacity="0.8"/>
+</svg>
