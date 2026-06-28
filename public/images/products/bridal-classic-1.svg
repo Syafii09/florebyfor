@@ -1,0 +1,21 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fffbf7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fff5ee;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <circle cx="400" cy="350" r="145" fill="#FFFFFF" opacity="0.98"/>
+  <circle cx="370" cy="320" r="100" fill="#FFF8F0" opacity="0.95"/>
+  <circle cx="430" cy="330" r="105" fill="#FFFFFF" opacity="0.95"/>
+  <circle cx="400" cy="430" r="110" fill="#FFF8F0" opacity="0.9"/>
+  <circle cx="330" cy="310" r="85" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="470" cy="320" r="90" fill="#FFF8F0" opacity="0.9"/>
+  <circle cx="360" cy="480" r="80" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="440" cy="490" r="75" fill="#FFF8F0" opacity="0.85"/>
+  <path d="M 350 600 L 340 750 L 335 900 L 400 950 L 465 900 L 460 750 L 450 600" fill="#F5DEB3" opacity="0.9"/>
+  <path d="M 300 480 Q 320 520 360 560" stroke="#FFD700" stroke-width="8" opacity="0.7"/>
+  <path d="M 500 480 Q 480 520 440 560" stroke="#FFD700" stroke-width="8" opacity="0.7"/>
+  <text x="400" y="1050" font-size="24" font-weight="bold" text-anchor="middle" fill="#8B7355">Bridal Bouquet • 650K</text>
+</svg>

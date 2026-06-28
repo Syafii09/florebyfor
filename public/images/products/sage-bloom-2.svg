@@ -1,0 +1,15 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e7f4e4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#5B6B56" opacity="0.7">DETAIL</text>
+  <circle cx="350" cy="500" r="85" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="450" cy="520" r="90" fill="#F5F5F5" opacity="0.85"/>
+  <path d="M 300 650 Q 290 750 285 900" stroke="#9CA3AF" stroke-width="8" opacity="0.7"/>
+  <path d="M 500 650 Q 510 750 515 900" stroke="#9CA3AF" stroke-width="8" opacity="0.7"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#5B6B56">Flower Close-up</text>
+</svg>

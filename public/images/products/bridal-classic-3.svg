@@ -1,0 +1,17 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fffbf7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fff5ee;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#8B7355" opacity="0.7">FULL BOUQUET</text>
+  <circle cx="320" cy="280" r="85" fill="#FFFFFF" opacity="0.98"/>
+  <circle cx="450" cy="300" r="90" fill="#FFF8F0" opacity="0.98"/>
+  <circle cx="360" cy="400" r="80" fill="#FFFFFF" opacity="0.95"/>
+  <circle cx="480" cy="380" r="85" fill="#FFF8F0" opacity="0.95"/>
+  <circle cx="400" cy="510" r="75" fill="#FFFFFF" opacity="0.9"/>
+  <path d="M 350 600 L 340 750 L 360 750 L 400 950 L 440 750 L 460 750 L 450 600" fill="#F5DEB3" opacity="0.9"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#8B7355">Full Bouquet</text>
+</svg>

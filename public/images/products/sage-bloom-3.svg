@@ -1,0 +1,15 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e7f4e4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#5B6B56" opacity="0.7">ARRANGEMENT</text>
+  <circle cx="280" cy="480" r="70" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="400" cy="520" r="85" fill="#F5F5F5" opacity="0.9"/>
+  <circle cx="520" cy="490" r="75" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M 400 600 L 390 750 L 410 750 Z" fill="#4CAF50" opacity="0.5"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#5B6B56">Full Arrangement</text>
+</svg>

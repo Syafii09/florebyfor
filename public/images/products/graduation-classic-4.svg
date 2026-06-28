@@ -1,0 +1,7 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#9A7D00" opacity="0.7">PACKAGING</text>
+  <rect x="150" y="500" width="500" height="350" fill="#E8D8C0" stroke="#9A7D00" stroke-width="3" rx="10"/>
+  <rect x="170" y="520" width="460" height="310" fill="#FFFAF0" rx="5"/>
+  <path d="M 400 700 L 390 800 L 410 800 Z" fill="#FFD700" opacity="0.5"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#9A7D00">Premium Wrapping</text>
+</svg>

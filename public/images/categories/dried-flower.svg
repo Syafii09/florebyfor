@@ -1,0 +1,18 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#faf8f4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5f1e8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="250" cy="180" r="90" fill="#F5E6D3" opacity="0.95"/>
+  <circle cx="350" cy="200" r="95" fill="#EDD5B8" opacity="0.95"/>
+  <circle cx="300" cy="280" r="100" fill="#F5E6D3" opacity="0.9"/>
+  <circle cx="220" cy="260" r="70" fill="#EDD5B8" opacity="0.9"/>
+  <circle cx="380" cy="250" r="80" fill="#F5E6D3" opacity="0.9"/>
+  <path d="M 200 360 Q 190 420 185 500" stroke="#C0A080" stroke-width="5" opacity="0.7"/>
+  <path d="M 300 380 Q 300 450 300 520" stroke="#D4B896" stroke-width="6" opacity="0.7"/>
+  <path d="M 400 370 Q 410 430 415 510" stroke="#C0A080" stroke-width="5" opacity="0.7"/>
+  <text x="300" y="550" font-size="20" font-weight="bold" text-anchor="middle" fill="#8B7355">Dried Flower</text>
+</svg>

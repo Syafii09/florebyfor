@@ -35,7 +35,7 @@ Dengan perawatan yang tepat, buket segar kamu bisa bertahan 5-7 hari atau bahkan
     `,
     // Recommended: 800×450px for card, 1200×514px for hero
     coverImage:
-      "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=800&q=80",
+      "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80",
     category: "Care",
     readTime: 4,
     publishedAt: "2025-03-15",
@@ -69,7 +69,7 @@ Samakan warna buket dengan toga atau tema kampus. Details kecil seperti ini biki
 Semua ide di atas bisa di-customize di FLORÈ sesuai budget dan preferensi. Hubungi kami via WhatsApp! 🎓
     `,
     coverImage:
-      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80",
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
     category: "Inspirasi",
     readTime: 5,
     publishedAt: "2025-02-20",
@@ -106,7 +106,7 @@ Pampas, lavender, dan bunny tail grass cocok untuk yang nggak ingin repot merawa
 Tidak yakin pilihan mana yang terbaik? Konsultasi gratis dengan tim FLORÈ. Kami dengan senang hati membantu! 🌿
     `,
     coverImage:
-      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&q=80",
+      "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=800&q=80",
     category: "Tips",
     readTime: 6,
     publishedAt: "2025-01-10",

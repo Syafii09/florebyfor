@@ -165,7 +165,7 @@ export default function CustomOrder() {
           >
             <div className="relative aspect-[4/5] rounded-sm overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1518882605630-8e0a1ee24f8c?w=800&q=80"
+                src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800&q=80"
                 alt="Florist crafting custom bouquet"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"

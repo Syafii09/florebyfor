@@ -1,0 +1,22 @@
+<svg viewBox="0 0 1200 514" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff5f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffe8f0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="514" fill="url(#bg)"/>
+  <circle cx="250" cy="180" r="100" fill="#FFB6D9" opacity="0.9"/>
+  <circle cx="450" cy="200" r="110" fill="#FF69B4" opacity="0.9"/>
+  <circle cx="650" cy="150" r="105" fill="#FF1493" opacity="0.9"/>
+  <circle cx="850" cy="180" r="100" fill="#FFB6D9" opacity="0.9"/>
+  <circle cx="1050" cy="160" r="95" fill="#FF69B4" opacity="0.85"/>
+  <circle cx="350" cy="350" r="95" fill="#FF69B4" opacity="0.85"/>
+  <circle cx="550" cy="370" r="100" fill="#FFB6D9" opacity="0.85"/>
+  <circle cx="750" cy="360" r="98" fill="#FF1493" opacity="0.8"/>
+  <circle cx="950" cy="350" r="96" fill="#FFB6D9" opacity="0.8"/>
+  <path d="M 200 400 Q 190 450 185 514" stroke="#228B22" stroke-width="8" opacity="0.6"/>
+  <path d="M 600 420 Q 600 470 600 514" stroke="#228B22" stroke-width="10" opacity="0.6"/>
+  <path d="M 1000 410 Q 1010 460 1015 514" stroke="#228B22" stroke-width="8" opacity="0.6"/>
+  <text x="600" y="500" font-size="32" font-weight="bold" text-anchor="middle" fill="#8B4789">Merawat Buket Bunga</text>
+</svg>

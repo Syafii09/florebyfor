@@ -1,0 +1,19 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fffef0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fff8e7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="200" r="120" fill="#FFD700" opacity="0.95"/>
+  <circle cx="270" cy="170" r="75" fill="#FFA500" opacity="0.95"/>
+  <circle cx="330" cy="180" r="80" fill="#FFD700" opacity="0.9"/>
+  <circle cx="300" cy="260" r="95" fill="#FFA500" opacity="0.9"/>
+  <circle cx="250" cy="240" r="65" fill="#FFD700" opacity="0.85"/>
+  <circle cx="350" cy="240" r="70" fill="#FFA500" opacity="0.85"/>
+  <polygon points="300,320 290,350 280,380 300,420 320,380 310,350 300,320" fill="#333333" opacity="0.7"/>
+  <polygon points="280,380 290,400 310,400 320,380" fill="#FFD700" opacity="0.7"/>
+  <polygon points="300,420 295,445 305,445" fill="#333333" opacity="0.6"/>
+  <text x="300" y="550" font-size="20" font-weight="bold" text-anchor="middle" fill="#9A7D00">Wisuda</text>
+</svg>

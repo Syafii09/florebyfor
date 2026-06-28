@@ -1,0 +1,17 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fffbf7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fff5ee;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#8B7355" opacity="0.7">WITH SATIN</text>
+  <circle cx="350" cy="350" r="80" fill="#FFFFFF" opacity="0.98"/>
+  <circle cx="450" cy="370" r="85" fill="#FFF8F0" opacity="0.98"/>
+  <circle cx="400" cy="480" r="80" fill="#FFFFFF" opacity="0.95"/>
+  <path d="M 300 600 L 290 720 L 310 720 L 400 950 L 490 720 L 510 720 L 500 600" fill="#F5DEB3" opacity="0.9"/>
+  <path d="M 300 750 Q 320 850 340 920" stroke="#FFD700" stroke-width="6" opacity="0.8"/>
+  <path d="M 500 750 Q 480 850 460 920" stroke="#FFD700" stroke-width="6" opacity="0.8"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#8B7355">With Ribbon</text>
+</svg>

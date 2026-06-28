@@ -1,0 +1,20 @@
+<svg viewBox="0 0 1200 514" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fffef0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fff8e7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="514" fill="url(#bg)"/>
+  <circle cx="300" cy="200" r="85" fill="#FFD700" opacity="0.9"/>
+  <circle cx="500" cy="180" r="90" fill="#FFA500" opacity="0.9"/>
+  <circle cx="700" cy="220" r="88" fill="#FFD700" opacity="0.9"/>
+  <circle cx="900" cy="200" r="85" fill="#FFA500" opacity="0.9"/>
+  <circle cx="1100" cy="210" r="80" fill="#FFD700" opacity="0.85"/>
+  <circle cx="400" cy="350" r="80" fill="#9370DB" opacity="0.85"/>
+  <circle cx="600" cy="370" r="85" fill="#DDA0DD" opacity="0.85"/>
+  <circle cx="800" cy="360" r="82" fill="#9370DB" opacity="0.8"/>
+  <circle cx="1000" cy="380" r="78" fill="#DDA0DD" opacity="0.8"/>
+  <path d="M 200 420 L 200 514 M 300 430 L 300 514 M 400 425 L 400 514" stroke="#333333" stroke-width="6" opacity="0.5"/>
+  <text x="600" y="500" font-size="32" font-weight="bold" text-anchor="middle" fill="#9A7D00">Buket Wisuda Aesthetic</text>
+</svg>

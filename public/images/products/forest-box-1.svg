@@ -1,0 +1,21 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dceedd;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <rect x="80" y="200" width="640" height="700" fill="#D4D4A0" stroke="#6B8E23" stroke-width="4" rx="8"/>
+  <rect x="100" y="220" width="600" height="660" fill="#E8E8B0" rx="4"/>
+  <path d="M 200 400 Q 190 450 185 550" stroke="#228B22" stroke-width="12" fill="none" opacity="0.8"/>
+  <path d="M 300 350 Q 290 420 285 550" stroke="#228B22" stroke-width="10" fill="none" opacity="0.8"/>
+  <path d="M 500 380 Q 510 450 515 550" stroke="#228B22" stroke-width="10" fill="none" opacity="0.8"/>
+  <path d="M 600 360 Q 610 430 615 550" stroke="#228B22" stroke-width="12" fill="none" opacity="0.8"/>
+  <circle cx="250" cy="300" r="60" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="400" cy="280" r="65" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="550" cy="310" r="55" fill="#F5F5F5" opacity="0.9"/>
+  <circle cx="320" cy="370" r="50" fill="#F5F5F5" opacity="0.85"/>
+  <circle cx="480" cy="360" r="55" fill="#FFFFFF" opacity="0.85"/>
+  <text x="400" y="1050" font-size="24" font-weight="bold" text-anchor="middle" fill="#556B2F">Forest Box • 325K</text>
+</svg>

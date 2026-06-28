@@ -1,0 +1,10 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#9A7D00" opacity="0.7">FULL VIEW</text>
+  <circle cx="350" cy="300" r="80" fill="#FFD700" opacity="0.9"/>
+  <circle cx="450" cy="320" r="85" fill="#FFA500" opacity="0.9"/>
+  <circle cx="400" cy="420" r="90" fill="#FFD700" opacity="0.85"/>
+  <circle cx="300" cy="380" r="70" fill="#FFA500" opacity="0.85"/>
+  <circle cx="500" cy="380" r="75" fill="#FFD700" opacity="0.8"/>
+  <path d="M 400 600 L 385 750 L 415 750 Z" fill="#333333" opacity="0.7"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#9A7D00">Full Bouquet</text>
+</svg>

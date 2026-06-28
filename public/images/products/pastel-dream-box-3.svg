@@ -1,0 +1,16 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef5f9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fef0f9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#9B6B95" opacity="0.7">FULL BOX</text>
+  <rect x="100" y="200" width="600" height="700" fill="#E8D4E0" stroke="#B8A8C0" stroke-width="4" rx="8"/>
+  <rect x="120" y="220" width="560" height="660" fill="#F5E8F5" rx="4"/>
+  <circle cx="280" cy="380" r="75" fill="#FFB6D9" opacity="0.9"/>
+  <circle cx="480" cy="360" r="80" fill="#DDA0DD" opacity="0.9"/>
+  <circle cx="380" cy="480" r="85" fill="#FFB6D9" opacity="0.85"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#9B6B95">Complete Box</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#9A7D00" opacity="0.7">ACCESSORIES</text>
+  <circle cx="300" cy="350" r="60" fill="#D4A5A5" opacity="0.9"/>
+  <polygon points="310,320 330,320 320,340 300,340" fill="#FFD700" opacity="0.8"/>
+  <rect x="420" y="330" width="200" height="120" fill="#8B6F47" opacity="0.8"/>
+  <circle cx="520" cy="390" r="20" fill="#8B4789" opacity="0.7"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#9A7D00">Boneka & Cokelat</text>
+</svg>

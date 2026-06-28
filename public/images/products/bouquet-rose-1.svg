@@ -1,0 +1,22 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff5f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffe8f0;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="280" fill="#FFB6D9" opacity="0.9" filter="url(#shadow)"/>
+  <circle cx="350" cy="350" r="120" fill="#FF69B4" opacity="0.95"/>
+  <circle cx="450" cy="380" r="100" fill="#FF1493" opacity="0.9"/>
+  <circle cx="400" cy="320" r="110" fill="#FFB6D9" opacity="0.85"/>
+  <circle cx="320" cy="420" r="90" fill="#FF69B4" opacity="0.9"/>
+  <circle cx="480" cy="440" r="95" fill="#C71585" opacity="0.8"/>
+  <circle cx="420" cy="480" r="80" fill="#FFB6D9" opacity="0.9"/>
+  <circle cx="370" cy="280" r="70" fill="#FF1493" opacity="0.85"/>
+  <path d="M 400 600 Q 390 700 385 850 L 385 950 Q 385 1000 400 1020 Q 415 1000 415 950 L 415 850 Q 410 700 400 600" fill="#228B22" opacity="0.7"/>
+  <text x="400" y="1050" font-size="24" font-weight="bold" text-anchor="middle" fill="#8B4789">Bouquet Rosé • 185K</text>
+</svg>

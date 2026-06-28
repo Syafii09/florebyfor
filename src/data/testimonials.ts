@@ -16,11 +16,11 @@ export const testimonials: Testimonial[] = [
     rating: 5,
     productImage:
       // Recommended: 400×500px, JPG/WebP
-      "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=400&q=80",
+      "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=400&q=80",
     isFeatured: true,
     isVisible: true,
     date: "2025-02-14",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80",
   },
   {
     id: "2",
@@ -30,11 +30,11 @@ export const testimonials: Testimonial[] = [
       "Pesan buat wisuda adek, hasilnya gorgeous banget! Tim FLORÈ responsif dan sabar bantu pilih warna yang cocok sama toga. Recommended banget!",
     rating: 5,
     productImage:
-      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=400&q=80",
+      "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=400&q=80",
     isFeatured: true,
     isVisible: true,
     date: "2025-01-20",
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
+    avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80",
   },
   {
     id: "3",
@@ -44,11 +44,11 @@ export const testimonials: Testimonial[] = [
       "Hari Pernikahanku terasa lebih lengkap dengan bridal bouquet dari FLORÈ. Warnanya persis banget kayak yang aku mau. Terima kasih! 💍",
     rating: 5,
     productImage:
-      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&q=80",
+      "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=400&q=80",
     isFeatured: false,
     isVisible: true,
     date: "2024-12-15",
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
+    avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&q=80",
   },
   {
     id: "4",
@@ -62,7 +62,7 @@ export const testimonials: Testimonial[] = [
     isFeatured: false,
     isVisible: true,
     date: "2025-03-08",
-    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80",
+    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80",
   },
   {
     id: "5",
@@ -76,7 +76,7 @@ export const testimonials: Testimonial[] = [
     isFeatured: false,
     isVisible: true,
     date: "2025-01-05",
-    avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80",
+    avatar: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=100&q=80",
   },
   {
     id: "6",
@@ -86,7 +86,7 @@ export const testimonials: Testimonial[] = [
       "Aku custom warnanya sesuai permintaan, dan hasilnya persis seperti referensi yang aku kasih. Florist-nya sabar banget ngertiin request aku yangribet 😅",
     rating: 5,
     productImage:
-      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&q=80",
+      "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=400&q=80",
     isFeatured: false,
     isVisible: true,
     date: "2025-02-28",

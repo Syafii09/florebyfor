@@ -1,0 +1,9 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <text x="400" y="400" font-size="48" font-weight="bold" text-anchor="middle" fill="#9A7D00" opacity="0.7">FULL PACKAGE</text>
+  <circle cx="350" cy="250" r="80" fill="#FFD700" opacity="0.9"/>
+  <circle cx="450" cy="270" r="85" fill="#FFA500" opacity="0.9"/>
+  <circle cx="400" cy="370" r="90" fill="#FFD700" opacity="0.85"/>
+  <rect x="250" y="500" width="300" height="200" fill="#D4A5A5" stroke="#8B6F47" stroke-width="2" rx="4"/>
+  <rect x="150" y="750" width="500" height="150" fill="#8B6F47" opacity="0.7"/>
+  <text x="400" y="1050" font-size="20" font-weight="bold" text-anchor="middle" fill="#9A7D00">Luxe Package</text>
+</svg>

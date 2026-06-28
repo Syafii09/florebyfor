@@ -79,7 +79,7 @@ export default function About() {
               "https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=500&q=80",
               "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500&q=80",
               "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=500&q=80",
-              "https://images.unsplash.com/photo-1518882605630-8e0a1ee24f8c?w=500&q=80",
+              "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=500&q=80",
             ].map((src, i) => (
               <div
                 key={i}

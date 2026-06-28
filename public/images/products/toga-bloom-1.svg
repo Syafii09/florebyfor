@@ -1,0 +1,19 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0f5ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8f0ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <circle cx="400" cy="300" r="120" fill="#FFFFFF" opacity="0.95"/>
+  <circle cx="380" cy="280" r="80" fill="#F5F5F5" opacity="0.9"/>
+  <circle cx="420" cy="290" r="85" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="400" cy="360" r="95" fill="#FFD700" opacity="0.85"/>
+  <circle cx="360" cy="340" r="65" fill="#F5F5F5" opacity="0.85"/>
+  <circle cx="440" cy="340" r="70" fill="#FFD700" opacity="0.8"/>
+  <polygon points="400,500 350,580 340,750 400,950 460,750 450,580 400,500" fill="#001F3F" opacity="0.7"/>
+  <polygon points="400,520 400,560 380,540 380,500 400,520" fill="#FFD700" opacity="0.8"/>
+  <polygon points="400,520 400,560 420,540 420,500 400,520" fill="#FFD700" opacity="0.8"/>
+  <text x="400" y="1050" font-size="24" font-weight="bold" text-anchor="middle" fill="#4A5880">Toga & Bloom • 225K</text>
+</svg>

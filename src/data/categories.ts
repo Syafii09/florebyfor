@@ -13,7 +13,8 @@ export const categories: Category[] = [
     description: "Buket tangan untuk semua momen",
     icon: "🌸",
     // Category image: 600×600px, JPG/WebP
-    image: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1644297794109-f72951477f40?q=80&w=987",
     productCount: 5,
   },
   {
@@ -23,7 +24,8 @@ export const categories: Category[] = [
     description: "Spesial untuk hari kelulusan terbaik",
     icon: "🎓",
     // Category image: 600×600px, JPG/WebP
-    image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1622658641561-fe2ca339b039?q=80&w=987",
     productCount: 3,
   },
   {
@@ -33,7 +35,8 @@ export const categories: Category[] = [
     description: "Bunga dalam kotak elegan premium",
     icon: "📦",
     // Category image: 600×600px, JPG/WebP
-    image: "https://images.unsplash.com/photo-1561181286-d3fee7d55964?w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1660885900184-fe13ca69392c?q=80&w=1065",
     productCount: 3,
   },
   {
@@ -43,7 +46,8 @@ export const categories: Category[] = [
     description: "Buket bunga kering awet & estetik",
     icon: "🌾",
     // Category image: 600×600px, JPG/WebP
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1607500105153-2da3f8c83050?q=80&w=987",
     productCount: 2,
   },
   {
@@ -53,7 +57,8 @@ export const categories: Category[] = [
     description: "Dekorasi pernikahan yang tak terlupakan",
     icon: "💍",
     // Category image: 600×600px, JPG/WebP
-    image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1731994710373-849feb905390?q=80&w=987",
     productCount: 2,
   },
   {
@@ -63,7 +68,8 @@ export const categories: Category[] = [
     description: "Floral arrangement untuk acara spesial",
     icon: "🎉",
     // Category image: 600×600px, JPG/WebP
-    image: "https://images.unsplash.com/photo-1469371670807-01300f33fc7a?w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1747115276395-607f2e5dc269?q=80&w=2231",
     productCount: 2,
   },
 ];

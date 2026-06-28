@@ -1,0 +1,19 @@
+<svg viewBox="0 0 800 1067" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fffaf0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffe8cc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1067" fill="url(#bg)"/>
+  <circle cx="400" cy="380" r="180" fill="#FFD700" opacity="0.95"/>
+  <circle cx="400" cy="380" r="150" fill="#FFA500" opacity="0.9"/>
+  <circle cx="400" cy="380" r="100" fill="#FF8C00" opacity="0.85"/>
+  <circle cx="400" cy="380" r="70" fill="#8B5A00" opacity="0.8"/>
+  <polygon points="400,600 385,750 380,900 400,950 420,900 415,750 400,600" fill="#228B22" opacity="0.65"/>
+  <circle cx="350" cy="320" r="40" fill="#FFD700" opacity="0.8"/>
+  <circle cx="450" cy="320" r="40" fill="#FFD700" opacity="0.8"/>
+  <circle cx="380" cy="450" r="35" fill="#FFD700" opacity="0.8"/>
+  <circle cx="420" cy="450" r="35" fill="#FFD700" opacity="0.8"/>
+  <text x="400" y="1050" font-size="24" font-weight="bold" text-anchor="middle" fill="#9A6B00">Sunflower Delight • 135K</text>
+</svg>
